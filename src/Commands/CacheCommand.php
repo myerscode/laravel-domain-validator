@@ -30,9 +30,9 @@ class CacheCommand extends Command
         $this->info('Caching data sets...');
 
         $contents = Storage::disk(config('domain-validator.storage_driver'))->get(config('domain-validator.public_suffix.storage_name'));
-        Cache::store(config('domain-validator.cache_driver'))->add(config('domain-validator.public_suffix.cache_name'), $contents);
+        Cache::store(config('domain-validator.cache_driver'))->put(config('domain-validator.public_suffix.cache_name'), $contents);
 
         $contents = Storage::disk(config('domain-validator.storage_driver'))->get(config('domain-validator.iana_tld.storage_name'));
-        Cache::store(config('domain-validator.cache_driver'))->add(config('domain-validator.iana_tld.cache_name'), $contents);
+        Cache::store(config('domain-validator.cache_driver'))->put(config('domain-validator.iana_tld.cache_name'), $contents);
     }
 }
