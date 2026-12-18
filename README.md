@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/laravel-domain-validator-banner-dark.png">
+  <img alt="laravel-domain-validator" src="art/laravel-domain-validator-banner-light.png">
+</picture>
+
 # Laravel Domain Validator
 > A Laravel package for validating domain properties
 
