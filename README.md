@@ -3,9 +3,6 @@
   <img alt="laravel-domain-validator" src="art/laravel-domain-validator-banner-light.png">
 </picture>
 
-# Laravel Domain Validator
-> A Laravel package for validating domain properties
-
 [![Latest Stable Version](https://poser.pugx.org/myerscode/laravel-domain-validator/v/stable)](https://packagist.org/packages/myerscode/laravel-domain-validator)
 [![Total Downloads](https://poser.pugx.org/myerscode/laravel-domain-validator/downloads)](https://packagist.org/packages/myerscode/laravel-domain-validator)
 [![PHP Version Require](http://poser.pugx.org/myerscode/laravel-domain-validator/require/php)](https://packagist.org/packages/myerscode/laravel-domain-validator)
