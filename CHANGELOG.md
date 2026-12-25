@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [13.0.2] - 2026-12-25
+### Bug Fixes
+- [`a6ef232`](https://github.com/myerscode/laravel-domain-validator/commit/a6ef232510e62695075729df756c6b104d217e54) - overwrite cached data sets on refresh, add docs site *(PR [#13](https://github.com/myerscode/laravel-domain-validator/pull/13) by [@oniice](https://github.com/oniice))*
+- [`e088c92`](https://github.com/myerscode/laravel-domain-validator/commit/e088c926866da54d5c710b0e5f79ca0a132dea78) - **ci**: run dependabot auto-merge on pull_request *(PR [#14](https://github.com/myerscode/laravel-domain-validator/pull/14) by [@oniice](https://github.com/oniice))*
+
+
 ## [13.0.1] - 2026-10-31
 ### New Features
 - [`dc69fb2`](https://github.com/myerscode/laravel-domain-validator/commit/dc69fb24ac312f6d2b68721869c57375c9de5e25) - **ci**: add shared dependabot auto-merge *(PR [#7](https://github.com/myerscode/laravel-domain-validator/pull/7) by [@oniice](https://github.com/oniice))*
@@ -38,3 +44,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - [`a791f12`](https://github.com/myerscode/laravel-domain-validator/commit/a791f125ad9f2e9efb6b204b4b1f050c5d8dc204) fix(core): sanatize domain string when checking rule
 [13.0.0]: https://github.com/myerscode/laravel-domain-validator/compare/11.1.1...13.0.0
 [13.0.1]: https://github.com/myerscode/laravel-domain-validator/compare/13.0.0...13.0.1
+[13.0.2]: https://github.com/myerscode/laravel-domain-validator/compare/13.0.1...13.0.2
